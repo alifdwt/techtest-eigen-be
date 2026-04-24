@@ -44,6 +44,8 @@ src/
 8. **Mock data seeding** — `SeedService` yang auto-insert 5 books & 3 members saat startup
 9. **Menulis unit tests** — 13 test cases untuk BorrowService, BookService, MemberService
 10. **Verifikasi** — type-check pass, 13 tests pass, API endpoints terverifikasi via curl
+11. **Menambahkan .gitignore** — node_modules, dist, *.db, env, IDE, OS files
+12. **Mengerjakan algorithm tasks** — 4 soal algoritma dengan TypeScript di folder `algorithm/`
 
 ## API Endpoints
 
@@ -71,3 +73,16 @@ src/
 - `POST /borrows` — borrow berhasil, validasi max 2 & book availability berfungsi
 - `POST /borrows/return` — return berhasil, penalti untuk keterlambatan berfungsi
 - Swagger UI available at `/api`
+
+## Algorithm Tasks
+
+Dikerjakan menggunakan TypeScript dalam folder `algorithm/`.
+
+| # | Soal | File | Output |
+|---|------|------|--------|
+| 1 | Reverse alphabet (angka tetap di akhir) | `1-reverse-alphabet.ts` | `EIGEN1` |
+| 2 | Cari kata terpanjang dari kalimat | `2-longest-word.ts` | `mengerjakan: 11 character` |
+| 3 | Hitung kemunculan QUERY dalam INPUT | `3-count-query.ts` | `[1, 0, 2]` |
+| 4 | Selisih jumlah diagonal matriks NxN | `4-diagonal-difference.ts` | `3` |
+
+Semua output telah diverifikasi menggunakan `npx tsx`.
